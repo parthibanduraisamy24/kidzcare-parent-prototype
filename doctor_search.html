@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>doctor_search</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function go(s) { window.location.href = s + ".html"; }
+</script>
+</head>
+<body>
+<div class="phone">
+<header><div class="logo">k+</div>KidzCare⁺</header>
+<main>
+<div class='big-title'>Find Doctor</div>
+
+<div class='card'>
+ <div class='title'>Dr. Meena Sharma</div>
+ <div class='subtitle'>Pediatrician</div>
+ <div class='btn' onclick="go('doctor_profile')">View Profile</div>
+</div>
+
+<div class='card'>
+ <div class='title'>Dr. Rajesh Kumar</div>
+ <div class='subtitle'>Child Specialist</div>
+ <div class='btn' onclick="go('doctor_profile')">View Profile</div>
+</div>
+</main>
+
+<div class="navbar">
+ <button onclick="go('home')">Home</button>
+ <button onclick="go('milestones')">Milestones</button>
+ <button onclick="go('vaccines')">Vaccines</button>
+ <button onclick="go('doctor_search')">Doctors</button>
+ <button onclick="go('settings')">Settings</button>
+</div>
+
+
+</div>
+</body>
+</html>

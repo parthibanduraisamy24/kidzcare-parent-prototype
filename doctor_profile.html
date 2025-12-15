@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>doctor_profile</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function go(s) { window.location.href = s + ".html"; }
+</script>
+</head>
+<body>
+<div class="phone">
+<header><div class="logo">k+</div>KidzCare⁺</header>
+<main>
+<div class='big-title'>Doctor Profile</div>
+
+<div class='card'>
+ <div class='title'>Dr. Meena Sharma</div>
+ <div class='subtitle'>10 years experience</div>
+</div>
+
+<div class='btn' onclick="window.location.href='chat.html?doctor=meena_sharma'">Ask This Doctor</div>
+<div class='btn' onclick="go('appointment_book')">Book Appointment</div>
+</main>
+
+<div class="navbar">
+ <button onclick="go('home')">Home</button>
+ <button onclick="go('milestones')">Milestones</button>
+ <button onclick="go('vaccines')">Vaccines</button>
+ <button onclick="go('doctor_search')">Doctors</button>
+ <button onclick="go('settings')">Settings</button>
+</div>
+
+
+</div>
+</body>
+</html>

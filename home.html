@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>home</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function go(s) { window.location.href = s + ".html"; }
+</script>
+</head>
+<body>
+<div class="phone">
+<header><div class="logo">k+</div>KidzCare⁺</header>
+<main>
+<div class='big-title'>Welcome, Parent</div>
+<div class='card'>
+ <div class='title'>Aarav – 10 months</div>
+ <div class='subtitle'>Next vaccine in 5 days</div>
+ <div class='btn' onclick="go('vaccines')">View Vaccines</div>
+</div>
+
+<div class='card'>
+ <div class='title'>Ask a Doctor</div>
+ <div class='subtitle'>Chat instantly with a pediatrician</div>
+ <div class='btn' onclick="go('ask_doctor')">Start Chat</div>
+</div>
+
+<div class='card'>
+ <div class='title'>Milestone Progress</div>
+ <div class='subtitle'>12 of 45 completed</div>
+ <div class='btn' onclick="go('milestones')">Open Tracker</div>
+</div>
+
+<div class='card'>
+ <div class='title'>FAQ</div>
+ <div class='subtitle'>Common concerns answered</div>
+ <div class='btn' onclick="go('faq')">Open FAQ</div>
+</div>
+</main>
+
+<div class="navbar">
+ <button onclick="go('home')">Home</button>
+ <button onclick="go('milestones')">Milestones</button>
+ <button onclick="go('vaccines')">Vaccines</button>
+ <button onclick="go('doctor_search')">Doctors</button>
+ <button onclick="go('settings')">Settings</button>
+</div>
+
+
+</div>
+</body>
+</html>

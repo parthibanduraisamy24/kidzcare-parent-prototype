@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>chat</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function go(s) { window.location.href = s + ".html"; }
+</script>
+</head>
+<body>
+<div class="phone">
+<header><div class="logo">k+</div>KidzCare⁺</header>
+<main>
+<div id='chatTitle' class='big-title'>Chat</div>
+<div id='status' class='subtitle'></div>
+
+<script>
+const p = new URLSearchParams(window.location.search);
+const d = p.get("doctor");
+if(d === "all"){
+    chatTitle.innerText = "Ask All Doctors";
+    status.innerText = "First available pediatrician will reply";
+} else {
+    chatTitle.innerText = "Chat with " + d.replace("_"," ");
+    status.innerText = "Doctor will respond shortly";
+}
+</script>
+
+<div class="quick-replies">
+ <div class="quick-item">Fever duration?</div>
+ <div class="quick-item">Upload photo</div>
+ <div class="quick-item">Symptoms?</div>
+</div>
+
+<div class='chat-bubble-parent'>My baby has fever</div>
+<div class='chat-bubble-doctor'>Please monitor temperature</div>
+</main>
+
+<div class="navbar">
+ <button onclick="go('home')">Home</button>
+ <button onclick="go('milestones')">Milestones</button>
+ <button onclick="go('vaccines')">Vaccines</button>
+ <button onclick="go('doctor_search')">Doctors</button>
+ <button onclick="go('settings')">Settings</button>
+</div>
+
+<div class='chat-input'><input placeholder='Type message...'><button>📎</button><button>🎤</button></div>
+</div>
+</body>
+</html>

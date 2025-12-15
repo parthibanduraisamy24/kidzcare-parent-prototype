@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>ask_doctor</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function go(s) { window.location.href = s + ".html"; }
+</script>
+</head>
+<body>
+<div class="phone">
+<header><div class="logo">k+</div>KidzCare⁺</header>
+<main>
+<div class='big-title'>Ask a Pediatrician</div>
+
+<div class='card'>
+ <div class='title'>Ask All Doctors</div>
+ <div class='subtitle'>First available doctor will reply</div>
+ <div class='btn' onclick="window.location.href='chat.html?doctor=all'">Ask All Doctors</div>
+</div>
+
+<div class='big-title'>Choose Doctor</div>
+
+<div class='card'>
+ <div class='title'>Dr. Meena Sharma</div>
+ <div class='subtitle'>Pediatrician — 10 yrs exp</div>
+ <div class='btn' onclick="window.location.href='chat.html?doctor=meena_sharma'">Chat Now</div>
+</div>
+
+<div class='card'>
+ <div class='title'>Dr. Rajesh Kumar</div>
+ <div class='subtitle'>Child Specialist — 8 yrs exp</div>
+ <div class='btn' onclick="window.location.href='chat.html?doctor=rajesh_kumar'">Chat Now</div>
+</div>
+</main>
+
+<div class="navbar">
+ <button onclick="go('home')">Home</button>
+ <button onclick="go('milestones')">Milestones</button>
+ <button onclick="go('vaccines')">Vaccines</button>
+ <button onclick="go('doctor_search')">Doctors</button>
+ <button onclick="go('settings')">Settings</button>
+</div>
+
+
+</div>
+</body>
+</html>
